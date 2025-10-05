@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- bootstrap cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- aos cdn -->
+         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+         <!-- aos script -->
+          <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+          <!-- animate.css -->
+           <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body>
+    <div class="d-flex justfy-content-center align-items-center" style="height: 100vh; background-color: orange;">
+        <div class="row bg-light position-absolute top-50 start-50 border rounded-5 translate-middle pt-5 ps-5 w-75 h-75">
+            <div class="col-6 ps-2 py-5">
+                <p class="navlog fs-1 fw-bold ms-1 animate__animated animate__rotateIn" style="color: orange;">Tastes <br><span
+                        class="navHead fs-5 fw-semibold">of</span> HOME</p>
+                <h6>Sign In to your Account</h6>
+                <form action="">
+                    <input id="username" type="text" placeholder="Username" class="form-control my-4">
+                    <input id="password" type="password" placeholder="Password" class="form-control my-4">
+                    <button onclick="login()" type="button" class="btn text-light fs-5" style="background-color: orange;">Login</button>
+                </form>
+            </div>
+            <div class="col-6 ps-5 py-5 w-50">
+                <img data-aos="flip-left" data-aos-duration="2000" class="w-50" src="./images/login.png" alt="No image">
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+        const login = ()=>{
+    const userInputName = username.value
+    const userInputPswrd = password.value
+    if(userInputName && userInputPswrd){
+        //stroe username to local storage
+        localStorage.setItem("user",userInputName)
+
+        //redirect to dashboard
+        window.location ="dashboard.html"
+    }else{
+        alert("Please input valid data")
+    }
+}
+    </script>
+    <script>
+  AOS.init();
+</script>
+</html>

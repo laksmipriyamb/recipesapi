@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.navlog{
+    font-family: "WindSong", cursive;
+    line-height: 2rem;
+}
+.navHead{
+    line-height: 1rem;
+}
+#login{
+    color: white;
+}
+#login:hover{
+    color: orange;
+    text-decoration: underline;
+}
+#Home{
+    background-image: url('./images/Home.jpg');
+    background-size: cover;
+    ;
+    height: 100vh;
+}
+.foodcap{
+    font-family: "Playfair Display SC", serif;
+    padding: 150px;
+    background-color: rgba(0, 0, 0, 0.874);
+    border-radius: 20px;
+    width: 60%;
+    margin: auto;
+    -webkit-mask-image: radial-gradient(closest-side, black 70%, transparent 100%);
+    mask-image: radial-gradient(closest-side, black 70%, transparent 100%);
+    -webkit-mask-composite: source-over;
+    mask-composite: add;
+}
+.foodHead{
+    font-family: "Caveat", cursive;
+    font-size: 110px;
+    
+}
+.start{
+    border-radius: 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+}
+.start:hover{
+    background-color: white;
+    border: 5px solid orange;
+    color: orange;
+}
+.modalcap{
+    font-family: "Cormorant Garamond", serif;
+
+}
+.createacc{
+    border-radius: 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+    margin-bottom: 60px;
+}
+.mealType{
+    font-family: "Yesteryear", cursive;
+    font-size: 50px;
+    padding: 50px 0px 10px 50px;
+    color: orange;
+    text-shadow: 1px 1px 1px black;
+}
+.typeofMeals{
+    padding: 20px 30px;
+    width: 40%;
+    border: 5px solid orange;
+    font-size: 20px;
+    font-weight: 500;
+    margin: 15px;
+    background-color: white;
+}
+.typeofMeals:hover{
+    background-color: orange;
+    color: white;
+}
+#output,#output1{
+    height: 550px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    background-color:rgba(255, 166, 0, 0.259);
+}
+.cuisinenames{
+    font-family: "Dancing Script", cursive;
+    font-size: 40px;
+    font-weight: 400;
+    color: black;
+    background-color: white;
+    border: none;
+}
+.cuisinenames:hover{
+    color: orange;
+    text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.611);
+    font-weight: 600;
+}
+#output0{
+    height: 600px;
+
+    overflow-y: scroll;
+    scrollbar-width: none;
+    background-color:rgba(255, 166, 0, 0.259);
+}
+#searchBox{
+    padding: 20px 100px 20px 8px;
+    margin: 50px 0px 0px 50px;
+    border: 5px solid orange;
+}
+#searchicon{
+    padding: 20px;
+    font-size: 16px;
+    border: 5px solid orange;
+    background-color: orange;
+    color: white;
+}
+#searchicon:hover{
+    background-color: white;
+    color: orange;
+}
+.hidname{
+    font-family: "Playfair Display SC", serif;
+    font-size: 150px;
+    font-weight: 800;
+    color: rgba(37, 37, 37, 0.868);
+}
+
+.footer{
+    background-color: orange;
+    width: 100%;
+}
